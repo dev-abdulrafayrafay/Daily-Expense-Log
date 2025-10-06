@@ -1,4 +1,6 @@
 import React, { useCallback, useEffect } from 'react';
+import { Link } from 'react-router-dom';
+import { Button } from '@/components/ui/button';
 import { ExpenseForm } from '@/components/ExpenseForm';
 import { TotalsCard } from '@/components/TotalsCard';
 import { ExpenseList } from '@/components/ExpenseList';
@@ -85,6 +87,11 @@ const Index = () => {
           <p className="text-muted-foreground">
             Track your daily expenses and stay on budget
           </p>
+          <div className="mt-4 flex justify-center">
+            <Button asChild>
+              <Link to="/calculator">Open Calculator</Link>
+            </Button>
+          </div>
         </header>
 
         <div className="space-y-6">
